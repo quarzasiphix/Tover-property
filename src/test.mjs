@@ -13,3 +13,11 @@ for(const [key,b] of Object.entries(brands)){
 }
 assert(!brands['aldek-budowlane'].phone||brands['aldek-budowlane'].phone!==brands['servis-kamienica'].phone);
 console.log(`Passed checks for both brands and ${count} service pages.`);
+
+const {aldekCatalogue}=await import('./aldek-catalogue.mjs');
+const aldekRoot=new URL('../dist/aldek-budowlane/',import.meta.url);
+const homepage=await readFile(new URL('index.html',aldekRoot),'utf8');
+assert.equal(new Set(aldekCatalogue.map(s=>s.slug)).size,aldekCatalogue.length);
+for(const s of aldekCatalogue){assert(homepage.includes('uslugi/'+s.slug+'/'));await access(new URL('uslugi/'+s.slug+'/index.html',aldekRoot));}
+const idx=JSON.parse(await readFile(new URL('index.json',aldekRoot),'utf8'));assert.equal(idx.catalogue.length,aldekCatalogue.length);
+console.log('Verified '+aldekCatalogue.length+' individual Aldek pages.');
