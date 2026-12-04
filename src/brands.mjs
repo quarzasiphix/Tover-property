@@ -12,7 +12,7 @@ const services = {
 };
 // Proposed specialist capabilities are excluded until the business confirms them.
 export const brands = {
- 'servis-kamienica': {name:'Servis Kamienica',initials:'SK',area:'Łódź i okolice',phone:'+48792892354',phoneLabel:'+48 792 892 354',email:'serviskamienica@o2.pl',domain:'',accent:'#e5a84b',ink:'#152b35',headline:'Dbamy o budynki. Na każdej wysokości.',lead:'Prace alpinistyczne, rynny, elewacje i bieżące naprawy nieruchomości. Dla administracji, zarządców i klientów indywidualnych.',services:['high','gutter','wash','facade','maintenance','clearance','transport'],proposed:['birds','outdoor','winter']},
+ 'servis-kamienica': {name:'Servis Kamienica',initials:'SK',area:'Łódź i okolice',phone:'+48792892354',phoneLabel:'+48 792 892 354',email:'serviskamienica@o2.pl',domain:'serviskamienica.com',accent:'#e5a84b',ink:'#152b35',headline:'Dbamy o budynki. Na każdej wysokości.',lead:'Prace alpinistyczne, rynny, elewacje i bieżące naprawy nieruchomości. Dla administracji, zarządców i klientów indywidualnych.',services:['high','gutter','wash','facade','maintenance','clearance','transport'],proposed:['birds','outdoor','winter']},
  'aldek-budowlane': {name:'Aldek Budowlane',initials:'AB',area:'Łódź i okolice',phone:'',phoneLabel:'',email:'',domain:'',profile:'https://www.ksiegai.pl/firmy/aldek-budowlane/',accent:'#e0bd79',ink:'#29372f',headline:'Solidna pomoc przy budynkach i remontach.',lead:'Prace budowlane, drobne naprawy, transport i opróżnianie nieruchomości. Zlecenia dla administracji i klientów indywidualnych.',services:['maintenance','clearance','transport','gutter','high','facade','wash','outdoor'],proposed:['birds','winter']}
 };
 export {services};
