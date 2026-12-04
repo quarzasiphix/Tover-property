@@ -1,0 +1,1 @@
+{"name":"tovernet-property-sites","version":"0.1.0","private":true,"type":"module","scripts":{"build":"node src/build.mjs","test":"node src/test.mjs","preview":"node src/preview.mjs"},"engines":{"node":">=20"}}
